@@ -1,0 +1,1 @@
+Snorkle is a craftable enchantment that applies respiration to a head piece armor.
