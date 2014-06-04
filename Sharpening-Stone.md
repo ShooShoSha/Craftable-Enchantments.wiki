@@ -1,0 +1,1 @@
+Sharpening Stone is a craftable enchantment that applies sharpness to a sword.
