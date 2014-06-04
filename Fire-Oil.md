@@ -1,0 +1,1 @@
+Fire Oil is a craftable enchantment that applies fire aspect to swords.
