@@ -1,0 +1,1 @@
+Blast Resistant Pad is a craftable enchantment that enchants a chest piece armor with blast protection.
