@@ -1,0 +1,1 @@
+Reinforced Nock is a craftable enchantment that applies power to a bow.
