@@ -1,0 +1,1 @@
+Horse Hair is a component item found from horse drops. It is used in [[Reinforced Nock]].
