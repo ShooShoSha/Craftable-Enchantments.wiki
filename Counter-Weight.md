@@ -1,0 +1,1 @@
+Counter Weight is a craftable enchantment that applies knockback to sword. Its strength is dependent on its center material. A smooth stone block grants level one; an iron block grants level two.
