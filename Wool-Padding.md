@@ -1,0 +1,1 @@
+Wool Padding is a craftable enchantment that applies feather falling to a foot piece armor.
