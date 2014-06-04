@@ -1,0 +1,1 @@
+Studs is a craftable enchantment that applies thorns to a chest piece armor.
