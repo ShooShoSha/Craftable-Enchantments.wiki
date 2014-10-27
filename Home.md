@@ -1,1 +1,10 @@
-Welcome to the Craftable-Enchantments wiki!
+Craftable Enchantments provide a means to make low-level enchantments. To do so, create one of the following enchantment pieces and combine it with the appropriate armor, tool, or weapon to apply the enchantment.
+* [[Armor Kit]]
+* [[Blast Resistant Pad]]
+* [[Counter Weight]]
+* [[Fire Oil]]
+* [[Reinforced Nock]]
+* [[Sharpening Stone]]
+* [[Snorkle]]
+* [[Studs]]
+* [[Wool Padding]]
